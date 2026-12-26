@@ -7,6 +7,7 @@ date-released: 2026-10-20
 doi: 10.6084/m9.figshare.34716696
 license: MIT
 repository-code: "https://github.com/mborille/tratamento-superficie-material"
+url: "https://www.lentedecontatodental.poa.br/tratamento-superficie-material/"
 authors:
   - family-names: Borille
     given-names: Marcelo Barboza
@@ -20,3 +21,18 @@ keywords:
   - zircônia
   - open source software
 abstract: "Monta o protocolo de tratamento de superfície da peça, do dente e da cimentação conforme o material restaurador (feldspática, leucita, dissilicato de lítio, silicato de lítio com zircônia, cerâmica híbrida, resina CAD/CAM e zircônia), com cronômetro e avisos. Aplicativo HTML independente. Ferramenta de estudo; os valores são usuais da literatura e a instrução do fabricante prevalece."
+references:
+  - type: article
+    status: preprint
+    title: "A material-indexed educational surface-treatment reference for adhesive ceramic workflows"
+    authors:
+      - family-names: Borille
+        given-names: Marcelo Barboza
+        orcid: "https://orcid.org/0009-0000-5422-207X"
+    year: 2026
+    doi: 10.5281/zenodo.25636893
+    url: "https://doi.org/10.5281/zenodo.25636893"
+    publisher:
+      name: Zenodo
+    license: CC-BY-4.0
+    notes: "Technical preprint describing this software; not peer reviewed."
