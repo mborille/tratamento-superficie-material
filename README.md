@@ -4,6 +4,14 @@ Abrir no navegador: [mborille.github.io/tratamento-superficie-material/tratament
 
 Monta o passo a passo do tratamento de superfície da peça (face interna), do dente e da cimentação, a partir do material da restauração, do substrato do dente, do cimento e de a peça ter sido provada com saliva. Tem cronômetro nos passos com tempo, avisos do que evitar e uma tabela comparativa dos materiais.
 
+## Documentação técnica e citação / Technical documentation and citation
+
+- **Página oficial / Official project page:** [Acessar / Open](https://www.lentedecontatodental.poa.br/tratamento-superficie-material/)
+- **Preprint técnico / Technical preprint (Zenodo):** [DOI 10.5281/zenodo.25636893](https://doi.org/10.5281/zenodo.25636893)
+- **Software arquivado / Archived software (Figshare):** [DOI 10.6084/m9.figshare.34716696](https://doi.org/10.6084/m9.figshare.34716696)
+
+Use o DOI do software para citar o programa e o DOI do preprint para citar seu texto descritivo. O preprint está em acesso aberto (CC BY 4.0), não foi revisado por pares e não demonstra validação clínica.
+
 ## Arquivos
 
 - `tratamento-superficie-material.html`: app de um arquivo só. Abra no navegador (computador ou celular). Nada é enviado a servidor.
