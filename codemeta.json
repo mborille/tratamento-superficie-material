@@ -1,0 +1,53 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "Tratamento de Superfície por Material: protocolo de peça, dente e cimentação para lentes e laminados",
+  "identifier": "https://doi.org/10.6084/m9.figshare.34716696",
+  "description": "Monta o protocolo de tratamento de superfície da peça, do dente e da cimentação conforme o material restaurador (feldspática, leucita, dissilicato de lítio, silicato de lítio com zircônia, cerâmica híbrida, resina CAD/CAM e zircônia), com cronômetro e avisos. Aplicativo HTML independente. Ferramenta de estudo; os valores são usuais da literatura e a instrução do fabricante prevalece.",
+  "codeRepository": "https://github.com/mborille/tratamento-superficie-material",
+  "url": "https://www.lentedecontatodental.poa.br/tratamento-superficie-material/",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0000-5422-207X",
+      "givenName": "Marcelo Barboza",
+      "familyName": "Borille"
+    }
+  ],
+  "datePublished": "2026-10-20",
+  "version": "0.1.0",
+  "programmingLanguage": [
+    "JavaScript"
+  ],
+  "runtimePlatform": "Web browser",
+  "keywords": [
+    "odontologia",
+    "cimentação adesiva",
+    "lentes de contato dentais",
+    "tratamento de superfície",
+    "ácido fluorídrico",
+    "zircônia",
+    "open source software"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25636893",
+    "identifier": "https://doi.org/10.5281/zenodo.25636893",
+    "name": "A material-indexed educational surface-treatment reference for adhesive ceramic workflows",
+    "url": "https://doi.org/10.5281/zenodo.25636893",
+    "description": "Technical preprint describing this software; not peer reviewed.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://orcid.org/0009-0000-5422-207X",
+        "givenName": "Marcelo Barboza",
+        "familyName": "Borille"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "relatedLink": [
+    "https://www.lentedecontatodental.poa.br/tratamento-superficie-material/"
+  ]
+}
